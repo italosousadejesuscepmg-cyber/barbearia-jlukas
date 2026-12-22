@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>J.Lukas Barber Shop, Gama</title>
+  <meta name="description" content="Barbearia no Setor Sul do Gama, aberta de domingo a domingo. Escolha o corte, o dia e a hora e mande o pedido pelo WhatsApp.">
+  <!-- cartão do link no WhatsApp (endereço completo: trocar quando mudar de domínio) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="J.Lukas Barber Shop">
+  <meta property="og:title" content="J.Lukas Barber Shop · Agende seu horário">
+  <meta property="og:description" content="Escolha o corte, o dia e a hora. O pedido vai pronto para o WhatsApp.">
+  <meta property="og:url" content="https://italosousadejesuscepmg-cyber.github.io/barbearia-jlukas/">
+  <meta property="og:image" content="https://italosousadejesuscepmg-cyber.github.io/barbearia-jlukas/img/capa-link.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <!-- proposta: tirar esta linha e o aviso do rodapé quando a barbearia aprovar -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a0a09">
+  <link rel="icon" href="./icone.png" type="image/png">
+  <!-- a abertura liga antes de tudo; se o JS não subir em 4 s, ela cai e a página aparece normal -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('abertura-on');
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      setTimeout(function () { if (!window.__aberturaViva) { d.classList.remove('abertura-on'); d.classList.add('abertura-fim'); } }, 4000);
+    })();
+  </script>
+  <style>html{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;background:#0a0a09}html:not(.assentou) *,html:not(.assentou) :before,html:not(.assentou) :after{transition:none!important}body{background:#0a0a09;margin:0}.abertura-on body{overflow:hidden}html:not(.js-pronto) .cardapio{margin-top:0!important}.abertura-on .nav,.abertura-on [data-ui]{opacity:0}</style>
+  <script type="module" crossorigin src="./assets/index-CgOtKHcP.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BsqM61JE.css">
+</head>
+<body>
+  <a class="pular-conteudo" href="#cardapio">Pular para os serviços</a>
+
+  <header class="nav" data-tema="escuro">
+    <a class="nav__logo" href="#topo" aria-label="J.Lukas Barber Shop, voltar ao início"><span class="logo-nome"></span></a>
+    <nav class="nav__links" aria-label="Seções">
+      <a href="#cardapio">Serviços</a><a href="#infinity">Plano</a><a href="#cortes">Cortes</a><a href="#casa">A casa</a><a href="#endereco">Onde fica</a>
+    </nav>
+    <button class="botao botao--claro botao--seta nav__cta" type="button" data-agendar>Agendar</button>
+  </header>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <symbol id="seta" viewBox="0 0 16 16"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="mais" viewBox="0 0 16 16"><path d="M8 2.5v11M2.5 8h11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <path id="tubo-nome" d="M0.1 361.2L0.0 362.4L0.1 363.0L0.5 363.7L14.4 380.8L17.6 384.4L20.8 387.8L25.7 392.2L31.9 397.2L38.5 402.0L45.5 406.6L52.9 411.1L60.5 415.0L68.4 418.6L74.9 421.1L84.2 424.2L91.6 426.3L96.5 427.6L101.5 428.7L109.1 430.1L116.6 431.1L123.9 431.7L131.0 431.9L137.5 431.6L144.1 430.9L150.6 429.9L157.0 428.5L165.4 426.3L171.6 424.2L179.8 421.1L183.7 419.4L187.7 417.5L193.8 414.4L199.7 410.9L207.4 405.8L213.1 401.7L220.5 395.9L226.0 391.3L233.2 384.8L237.0 381.2L242.5 375.6L248.0 369.7L253.3 363.6L258.5 357.3L265.3 348.7L270.2 342.2L276.4 333.4L279.5 328.8L284.0 321.9L288.3 314.8L292.5 307.5L297.8 297.9L302.9 288.3L310.9 272.7L314.6 264.8L318.0 257.1L322.9 245.5L331.9 223.5L340.2 202.1L344.5 190.5L348.7 178.7L356.2 156.4L361.2 140.3L364.1 130.1L369.3 111.1L369.8 110.2L370.4 109.6L371.1 109.2L371.9 109.1L372.7 109.1L418.6 120.3L419.4 120.3L420.2 120.1L421.0 119.5L421.5 118.8L423.6 112.0L424.7 107.6L425.4 103.8L425.6 100.7L425.7 96.0L425.2 90.5L424.4 84.9L423.2 79.6L421.7 74.5L419.6 68.4L417.1 62.4L414.3 56.6L412.1 52.8L409.7 49.0L400.5 35.8L400.1 35.4L399.4 35.0L398.6 34.8L397.8 34.8L378.1 39.9L372.9 41.5L369.1 42.9L364.4 45.0L359.8 47.4L354.4 50.7L340.5 59.7L339.8 60.1L339.0 60.2L335.9 59.8L307.7 54.9L298.5 53.5L290.4 52.5L277.1 51.0L263.4 49.7L249.5 48.6L238.1 47.9L224.5 47.3L210.9 47.0L195.0 46.8L176.9 46.8L161.1 47.0L126.1 47.9L125.2 48.0L124.2 48.6L116.6 56.2L113.5 59.5L110.6 62.9L107.3 67.3L103.7 72.7L100.9 77.6L98.7 82.0L96.8 86.9L95.0 93.0L93.2 100.7L92.5 104.6L91.9 108.4L91.4 114.3L91.4 116.8L91.6 119.0L92.0 121.8L92.6 125.1L93.9 130.0L94.5 130.9L95.4 131.5L96.2 131.7L97.1 131.6L145.4 120.7L157.7 118.1L180.8 113.5L191.0 111.5L201.3 109.8L212.0 108.2L223.2 106.7L236.8 105.1L248.2 104.1L259.6 103.2L270.8 102.6L277.3 102.5L286.0 102.4L316.9 102.8L318.0 103.0L318.9 103.7L319.4 104.3L319.7 105.1L319.7 106.0L319.6 106.5L307.2 146.3L302.4 161.0L294.2 184.3L289.4 197.6L285.4 208.1L281.1 218.5L276.6 228.5L270.7 240.7L264.5 252.7L259.3 262.1L253.9 271.3L248.2 280.0L243.7 286.3L236.7 295.7L229.2 304.7L223.0 311.5L216.7 317.9L213.5 320.9L210.2 323.7L206.9 326.4L203.8 328.7L197.7 332.8L194.6 334.7L190.0 337.3L185.2 339.7L180.4 341.9L175.7 343.8L170.9 345.5L166.2 346.9L162.0 348.0L157.8 348.8L153.6 349.4L149.4 349.9L143.9 350.2L139.7 350.2L134.3 350.0L130.3 349.6L125.3 348.9L121.5 348.2L116.5 347.0L112.8 345.9L108.0 344.2L103.3 342.3L99.9 340.7L96.6 339.0L92.2 336.4L89.0 334.2L84.9 331.2L81.9 328.9L79.1 326.4L76.4 324.0L74.0 321.5L71.9 319.1L69.3 315.7L61.0 303.4L60.4 302.9L59.9 302.7L59.1 302.5L58.6 302.5L57.5 302.8L51.4 305.8L39.2 311.5L31.0 315.8L26.5 318.4L23.8 320.2L21.1 322.2L18.4 324.7L16.9 326.2L14.9 328.5L12.0 332.6L9.4 336.8L6.3 342.7L4.8 345.8L3.4 349.6ZM352.6 199.8L344.9 220.1L344.8 221.0L345.0 221.8L345.5 222.5L347.2 223.9L350.0 226.0L354.6 228.9L359.9 231.8L364.2 233.9L369.5 236.1L373.9 237.5L378.5 238.7L381.1 239.3L385.0 239.9L389.0 240.3L393.1 240.5L409.2 240.9L410.0 241.1L410.7 241.6L411.4 242.5L411.6 243.3L411.5 244.5L408.4 255.3L406.5 262.3L402.7 278.1L402.4 278.8L401.8 279.5L400.9 280.1L382.6 286.8L372.1 291.0L351.9 300.0L351.1 300.5L350.5 301.2L347.3 307.5L346.5 309.4L346.0 310.8L345.7 312.3L345.7 313.9L345.8 315.6L346.2 317.6L346.9 319.8L347.9 322.5L349.4 325.5L350.6 327.4L352.0 329.4L353.7 331.3L358.4 336.3L359.1 336.9L359.9 337.2L360.4 337.2L361.2 337.2L361.8 337.0L372.4 331.9L392.8 321.9L402.8 317.2L412.6 313.0L417.4 311.1L422.1 309.6L429.6 307.3L435.2 305.7L442.4 304.0L447.8 302.9L454.8 301.9L460.0 301.3L465.1 301.1L469.9 301.1L475.9 301.3L480.5 301.8L486.4 302.6L490.7 303.5L494.9 304.6L498.9 305.8L502.6 307.3L506.7 309.3L510.5 311.6L515.1 314.9L519.3 318.3L523.4 322.4L524.9 324.2L526.3 326.2L527.4 328.3L529.4 332.4L530.5 334.4L533.4 337.8L535.8 340.3L537.8 341.8L538.7 342.2L539.4 342.4L540.1 342.4L540.9 342.2L542.4 341.4L544.4 339.9L546.1 338.1L546.7 337.0L546.9 335.9L546.6 334.8L544.5 331.5L542.9 328.3L541.7 324.8L540.8 321.0L540.0 316.3L539.3 310.1L539.1 305.5L539.2 298.9L539.1 298.0L538.6 297.0L537.2 295.1L533.6 290.8L529.6 286.6L526.0 283.4L522.4 280.5L519.5 278.5L516.4 276.6L513.3 275.0L510.1 273.5L506.6 272.2L503.0 271.1L498.2 269.8L493.2 268.8L488.2 268.1L483.2 267.5L479.3 267.4L475.4 267.5L471.4 267.8L456.9 269.4L454.8 269.6L453.8 269.2L452.9 268.5L452.4 267.6L452.3 266.5L455.7 249.3L458.7 232.7L459.0 231.9L459.5 231.2L460.1 230.7L464.1 228.6L485.0 217.7L490.1 214.9L495.0 211.9L499.8 208.7L504.5 205.4L509.0 201.9L514.9 197.0L520.7 192.0L527.5 185.5L532.8 180.0L538.9 173.2L543.6 167.4L549.2 160.1L553.4 154.1L558.3 146.5L561.8 140.6L565.4 133.9L568.0 128.6L570.4 123.5L572.5 118.3L573.8 114.4L574.9 110.5L575.6 106.7L576.3 101.4L576.5 97.0L576.4 91.8L575.8 87.6L574.9 83.6L573.9 80.7L572.2 77.0L570.0 73.3L567.3 69.6L565.2 67.2L563.6 65.6L560.4 62.7L557.0 60.4L555.2 59.4L553.2 58.5L549.0 57.1L544.6 56.1L540.0 55.4L535.3 55.2L529.7 55.3L525.1 55.8L522.8 56.2L519.4 56.9L514.7 58.3L509.0 60.5L503.6 63.1L499.1 65.7L494.7 68.8L489.3 73.3L485.1 77.2L480.1 82.5L475.4 88.1L472.4 92.0L468.7 97.5L465.2 103.3L460.3 112.4L453.0 126.6L448.8 135.2L444.7 144.1L440.0 154.9L432.7 172.3L428.3 183.3L419.5 206.2L418.9 207.1L418.5 207.5L417.8 207.9L416.7 208.0L395.0 206.6L388.8 206.0L384.2 205.5L378.3 204.5L372.9 203.3L366.2 201.5L356.0 198.4L355.4 198.2L354.5 198.3L353.5 198.7L353.1 199.1ZM479.6 185.6L478.9 185.9L478.4 185.9L477.5 185.8L476.8 185.5L476.2 185.0L475.7 184.3L475.4 183.6L475.4 183.0L475.5 182.2L480.4 167.5L482.3 162.1L483.9 158.1L486.1 152.9L489.1 146.7L491.6 141.7L494.2 136.8L497.0 132.0L499.9 127.3L505.6 118.9L509.2 114.0L512.0 110.4L517.7 103.6L520.7 100.5L523.6 97.6L526.4 95.1L529.9 92.4L533.5 89.9L538.1 87.0L542.0 84.8L543.0 84.6L543.6 84.7L544.4 85.0L545.0 85.5L545.5 86.2L545.7 86.9L545.7 88.0L542.4 102.5L541.0 107.7L539.7 111.6L538.3 115.4L536.7 119.4L533.1 127.2L530.5 132.3L528.4 136.1L524.0 143.5L518.4 151.6L513.2 158.4L507.6 164.8L502.7 169.7L498.7 173.3L496.8 174.9L493.7 177.1L488.4 180.5ZM561.6 239.1L559.9 243.6L557.9 250.2L556.0 257.4L554.3 264.8L553.0 272.2L551.8 279.9L550.8 288.1L550.2 294.7L549.9 301.0L549.9 306.7L550.1 310.7L550.9 316.4L551.6 320.2L552.7 323.7L554.1 326.6L555.5 328.6L556.8 329.9L558.2 331.0L559.7 332.0L561.3 332.9L563.0 333.7L564.7 334.3L566.5 334.7L568.2 335.0L569.6 335.1L571.4 335.1L574.8 334.7L578.8 333.6L582.8 332.0L585.4 330.7L587.9 329.0L590.9 326.5L593.8 323.7L598.9 318.1L601.7 314.7L605.0 310.1L609.2 303.8L610.1 303.1L611.2 302.8L612.0 302.8L612.5 303.0L613.3 303.4L613.8 304.1L614.2 304.8L614.6 307.2L615.1 308.9L615.6 310.3L616.2 311.4L617.0 312.7L618.3 314.3L619.5 315.5L621.1 316.9L623.0 318.2L625.3 319.6L627.4 320.7L629.7 321.5L631.6 322.1L633.0 322.4L634.1 322.2L635.0 321.6L635.4 321.2L635.7 320.5L635.9 319.9L635.9 319.1L635.6 318.3L634.5 316.2L633.5 314.2L632.9 312.3L632.4 310.5L631.9 308.3L631.7 306.3L631.7 304.7L631.8 302.4L632.2 300.4L632.7 298.2L634.0 294.5L635.6 291.0L639.4 283.8L639.7 283.0L640.2 275.9L641.1 266.8L642.0 260.6L643.3 253.2L645.8 241.7L647.1 237.2L650.5 226.8L651.3 223.6L651.8 221.6L652.0 219.8L652.1 218.2L652.0 216.7L651.7 215.1L651.3 213.5L650.7 212.1L650.0 210.9L649.1 209.7L647.9 208.5L646.5 207.6L644.7 206.7L642.6 206.0L639.9 205.3L637.6 204.9L635.2 204.8L633.0 204.8L631.2 205.1L629.1 205.6L627.4 206.2L625.7 207.1L624.5 207.9L623.3 208.9L621.9 210.3L620.5 212.1L617.7 216.2L613.6 223.4L611.5 227.4L609.7 231.5L607.3 237.6L603.2 248.5L597.0 268.1L593.8 277.2L591.1 283.7L587.7 291.3L587.1 292.2L586.1 292.8L585.6 292.9L584.7 292.9L584.2 292.8L583.5 292.4L582.9 291.8L582.6 291.3L582.4 290.5L582.4 289.6L583.8 282.4L585.6 275.5L592.0 253.4L595.2 243.7L596.1 240.4L596.6 238.1L596.7 235.9L596.4 234.1L595.7 232.0L594.6 230.1L593.0 228.1L591.1 226.5L588.6 225.1L585.7 223.9L583.0 223.2L581.4 222.9L580.1 222.9L577.8 223.1L575.4 223.9L572.8 225.2L570.3 226.8L567.8 228.9L566.3 230.7L564.7 233.0L563.2 235.6ZM681.9 305.7L682.1 305.0L682.3 304.5L682.8 303.8L683.5 303.4L695.7 298.2L699.4 296.9L702.3 296.0L705.3 295.4L707.6 295.0L710.1 294.7L713.7 294.5L718.9 294.5L731.9 294.8L736.3 294.8L736.8 294.7L737.6 294.3L741.5 291.4L742.2 290.7L742.6 290.0L742.7 288.8L742.1 284.2L742.0 280.2L742.2 276.3L742.7 271.9L742.6 271.1L742.0 270.1L741.1 269.5L739.3 268.8L736.4 268.1L734.2 267.7L730.2 267.6L722.4 268.0L721.6 267.9L720.6 267.4L719.9 266.6L719.5 265.6L719.5 264.5L719.9 263.5L736.2 240.4L740.3 235.0L751.1 220.9L753.9 217.0L755.7 214.2L760.2 206.9L761.1 205.0L761.6 203.6L762.0 202.0L761.9 200.6L761.5 199.2L760.8 197.8L760.0 196.7L759.0 195.6L757.7 194.3L756.2 193.1L752.9 190.9L749.5 189.1L747.9 188.5L746.3 188.1L743.8 187.7L742.6 187.8L741.4 188.0L739.2 188.9L737.0 190.2L734.9 191.9L731.4 195.1L729.6 197.2L726.6 201.4L720.2 211.6L717.8 215.2L713.4 221.2L707.7 228.3L707.1 228.8L706.3 229.1L705.5 229.1L704.6 228.9L703.9 228.5L703.4 227.9L703.0 227.1L702.9 226.3L703.8 221.8L705.0 217.5L706.6 213.2L709.1 207.3L713.8 197.4L726.2 172.6L730.4 164.5L734.8 156.8L737.0 153.3L739.0 150.3L743.9 144.0L752.9 133.2L753.5 132.2L753.6 131.6L753.6 130.8L753.4 130.3L753.0 129.6L749.5 125.7L747.5 123.9L745.5 122.4L743.4 121.3L740.6 120.0L737.8 119.0L735.3 118.4L732.9 118.1L730.7 118.1L728.5 118.5L726.5 119.2L724.3 120.3L722.1 121.7L719.4 123.8L717.3 125.8L715.0 128.3L712.8 131.1L709.8 135.2L707.6 138.5L704.7 143.0L701.4 148.7L699.3 152.5L696.1 159.1L692.5 167.4L688.7 177.2L684.9 187.6L682.1 196.1L676.2 216.1L669.5 239.5L667.7 245.3L665.7 250.8L663.6 256.3L661.3 261.8L651.6 283.3L649.7 287.3L645.7 294.9L644.4 297.7L643.4 300.1L642.9 301.8L642.6 303.3L642.5 304.9L642.6 306.7L643.0 308.5L643.5 310.1L644.4 311.9L645.4 313.7L646.9 315.6L648.3 317.1L649.9 318.4L651.7 319.7L653.7 320.8L655.8 321.8L657.9 322.7L660.4 323.4L662.7 323.9L665.0 324.2L667.4 324.3L669.5 324.3L671.2 324.1L672.7 323.8L674.2 323.3L675.8 322.5L677.2 321.6L678.5 320.5L679.5 319.4L680.7 317.5L681.1 316.3L681.4 315.1L681.7 312.3ZM703.4 262.9L702.5 263.5L701.7 263.7L700.6 263.7L699.9 263.4L699.2 262.8L698.7 261.9L698.5 260.8L698.6 260.0L701.7 253.6L704.6 248.1L707.0 243.9L709.3 240.3L710.1 239.2L711.1 238.6L712.1 238.4L713.2 238.7L713.9 239.1L714.3 239.5L714.6 239.9L714.9 240.7L714.9 241.8L714.3 243.3L711.2 250.6L708.6 255.8L707.2 258.0L706.0 259.8ZM814.1 276.2L814.7 275.6L815.1 275.3L815.6 275.1L816.5 275.0L817.3 275.1L818.0 275.5L818.5 275.9L819.0 276.5L819.3 277.6L819.1 281.1L819.4 284.4L819.9 287.7L820.7 290.9L821.6 293.5L822.7 295.7L824.0 297.5L825.6 299.1L827.4 300.6L829.5 302.0L832.1 303.3L834.4 304.0L836.7 304.5L838.7 304.7L840.9 304.6L843.7 304.2L846.0 303.7L848.9 302.9L851.7 301.9L854.4 300.7L856.3 299.8L858.6 298.3L862.8 295.3L867.8 290.8L870.9 287.8L873.2 284.9L879.0 277.4L880.9 275.1L883.0 272.9L886.6 269.5L889.8 266.7L894.5 263.0L895.3 262.1L895.5 261.6L895.6 260.7L895.5 259.9L895.3 259.4L889.2 251.7L884.8 246.7L882.2 243.5L881.6 243.0L881.0 242.8L880.2 242.7L879.6 242.8L878.6 243.3L878.1 243.9L871.8 254.5L868.5 259.8L865.3 264.4L862.8 267.1L861.2 268.8L859.0 270.7L854.7 274.0L853.7 274.3L852.6 274.2L851.6 273.6L850.9 272.7L850.7 271.6L850.4 265.9L850.5 262.3L850.9 259.2L851.6 255.2L852.6 251.0L853.9 246.6L855.4 242.2L858.4 234.6L859.9 231.4L861.6 228.1L865.4 221.6L874.9 206.8L875.3 205.6L875.3 204.8L875.1 203.9L873.1 199.7L871.8 197.5L870.7 196.3L868.9 194.7L866.8 193.1L865.0 192.0L863.2 191.0L861.3 190.1L860.0 189.6L858.3 189.1L856.9 188.9L855.9 188.9L854.7 189.1L853.2 189.5L851.6 190.2L849.8 191.2L843.7 195.2L840.4 197.8L834.7 202.9L834.0 203.3L833.2 203.5L832.4 203.4L831.7 203.1L826.4 199.4L823.5 197.7L821.4 196.8L817.5 195.6L813.9 194.9L812.0 194.7L810.3 194.7L807.4 195.0L805.9 195.4L804.5 195.9L802.5 196.8L801.0 197.6L798.9 199.0L796.8 200.5L791.9 204.6L785.1 210.8L780.2 215.8L776.2 220.4L772.5 225.2L769.2 230.2L766.8 234.5L764.0 240.2L761.9 245.0L759.7 251.0L757.8 256.9L755.3 265.5L753.9 270.9L753.0 276.2L752.7 280.2L752.8 283.0L753.2 286.3L754.0 289.4L755.2 293.0L756.5 295.8L758.4 298.8L760.3 301.1L762.9 303.4L764.7 304.7L766.6 305.8L770.1 307.5L773.5 308.6L776.2 309.0L777.9 309.0L779.3 308.9L782.4 308.2L784.3 307.6L786.1 306.8L789.1 305.3L792.1 303.4L794.4 301.5L796.7 299.1L799.5 295.8L807.5 285.5ZM793.8 267.0L793.1 267.5L792.1 267.8L791.2 267.7L790.5 267.4L789.8 266.9L789.3 266.2L789.0 265.4L789.1 264.3L792.1 255.5L795.0 248.3L799.8 238.3L801.7 234.5L803.2 231.9L805.4 228.6L807.0 226.4L808.8 224.6L810.6 223.2L812.1 222.4L813.3 221.9L816.7 220.8L819.7 220.1L820.5 220.2L821.2 220.5L821.7 220.8L822.2 221.5L822.4 221.9L822.6 222.7L822.5 223.6L821.9 226.5L820.9 230.2L820.0 232.9L818.7 235.6L816.9 238.9L814.8 242.3L812.3 245.7L809.1 250.0L805.8 254.1L800.8 259.8ZM912.3 262.5L912.9 263.5L913.0 264.5L912.9 265.3L912.3 266.3L901.1 274.8L896.8 278.2L893.5 281.1L885.8 288.4L882.1 292.2L878.8 296.2L876.6 299.5L874.7 303.3L873.8 305.7L872.9 308.1L872.3 310.6L871.8 313.0L871.5 315.4L871.5 317.5L871.6 319.1L871.9 320.8L872.5 322.4L873.4 324.1L874.6 326.0L875.8 327.5L877.5 329.2L879.0 330.4L880.8 331.6L882.7 332.5L884.9 333.3L887.9 334.0L891.1 334.4L895.2 334.6L899.3 334.5L903.0 334.2L906.9 333.6L910.9 332.7L915.0 331.5L918.8 330.2L922.6 328.6L925.4 327.2L929.0 325.2L932.6 322.9L936.1 320.4L939.4 317.6L942.3 314.8L944.8 311.9L946.9 308.9L948.7 305.6L950.6 301.4L952.1 297.2L953.1 293.0L953.6 289.5L953.7 286.4L953.4 283.2L952.9 280.1L951.9 276.7L951.0 274.5L949.6 272.3L948.2 270.2L944.1 265.0L943.9 264.5L943.8 263.6L943.9 262.8L944.2 262.3L945.0 261.4L961.1 249.5L968.2 244.5L973.7 240.7L978.8 237.5L984.0 234.6L989.1 232.0L998.6 227.4L999.1 227.1L999.6 226.4L1000.0 225.4L999.9 224.3L999.5 223.3L998.6 222.5L994.7 220.3L991.9 219.0L989.5 218.4L988.0 218.3L986.7 218.3L984.4 218.7L981.5 219.4L978.0 220.7L973.5 222.7L971.0 224.0L967.6 225.9L964.1 228.1L959.7 231.1L958.9 231.5L957.8 231.6L956.8 231.3L955.9 230.6L955.4 229.7L955.2 228.8L955.3 228.3L957.2 220.1L958.7 214.9L959.9 212.0L961.3 208.9L963.3 205.1L965.0 202.1L968.3 196.9L970.3 194.0L972.1 191.8L974.0 189.6L976.7 186.8L985.8 178.0L986.2 177.6L986.5 176.8L986.7 175.7L986.5 174.9L984.4 170.7L983.1 168.4L981.9 166.7L981.0 165.5L979.9 164.5L978.6 163.6L975.9 162.1L970.5 159.6L969.9 159.4L969.1 159.4L968.1 159.8L959.4 165.9L957.2 167.7L955.1 169.6L953.0 171.9L950.9 174.3L944.0 183.1L943.4 183.7L942.7 184.1L941.9 184.2L940.8 184.0L936.0 181.5L933.1 180.3L931.3 179.9L928.6 179.4L925.1 179.2L921.7 179.4L918.8 179.9L915.9 180.9L913.2 182.2L910.5 183.8L907.9 185.7L905.3 187.8L902.9 190.1L900.7 192.4L898.6 194.9L896.6 197.7L893.9 202.1L892.0 206.0L890.5 209.9L889.1 214.9L888.1 219.5L887.7 224.0L887.6 226.5L887.7 228.2L888.2 231.3L888.7 232.8L889.5 234.7L890.5 236.3L891.8 238.2L897.5 244.9L903.2 252.0ZM951.6 229.7L953.5 230.2L954.2 230.6L954.7 231.2L955.1 231.9L955.2 232.8L955.1 233.6L954.7 234.3L954.2 234.9L946.9 240.2L934.4 249.8L933.3 250.2L932.3 250.2L931.5 249.9L930.7 249.2L927.0 242.5L926.0 240.1L925.2 237.6L924.5 234.5L924.1 231.2L923.9 227.8L924.0 224.5L924.4 221.3L925.0 218.1L926.2 214.3L927.5 211.3L929.0 208.4L930.7 205.9L932.1 204.4L933.9 202.9L935.0 202.5L935.5 202.4L936.4 202.5L937.4 203.0L937.9 203.7L938.2 204.2L938.4 204.7L938.4 205.5L937.7 208.4L937.5 210.1L937.5 211.5L937.8 213.1L938.4 215.4L939.3 217.6L940.4 219.8L941.7 221.9L943.8 224.6L945.6 226.3L947.2 227.4L949.1 228.4ZM905.2 308.9L904.2 309.3L903.3 309.2L902.8 309.1L902.3 308.9L901.7 308.4L901.2 307.7L901.0 307.2L900.9 306.3L901.2 305.3L903.1 302.0L905.4 298.5L908.1 295.2L911.3 291.8L914.7 288.5L915.4 288.0L916.2 287.8L917.1 287.8L918.1 288.2L918.8 288.7L919.2 289.4L919.5 290.5L919.3 291.4L917.2 296.3L915.3 299.8L913.7 302.1L912.6 303.3L911.4 304.5L908.9 306.6Z"/><path id="tubo-tesoura" d="M666.1 112.1L665.9 112.4L666.1 112.8L667.1 113.9L667.4 114.0L667.7 113.9L730.8 76.8L796.7 122.9L797.0 123.0L797.3 123.0L799.0 121.3L799.1 120.9L798.9 120.6L745.0 67.7L792.7 40.2L792.9 39.9L792.9 39.5L789.9 33.0L789.6 32.8L789.2 32.8L773.5 38.8L768.1 40.9L757.8 45.6L753.3 47.3L750.7 48.0L748.2 48.5L739.3 49.0L730.8 55.8L722.3 49.1L716.1 47.9L713.4 47.3L710.8 46.5L707.0 45.0L701.2 42.3L688.8 35.9L672.4 27.2L672.1 27.2L671.9 27.2L671.6 27.5L669.3 32.7L669.2 33.1L669.4 33.4L717.8 67.1ZM669.1 31.4L669.9 30.2L670.7 28.9L671.2 27.6L671.6 26.1L671.8 24.6L671.9 23.0L671.7 21.4L671.5 19.8L671.0 18.1L670.4 16.5L669.6 14.9L668.7 13.3L667.7 11.8L666.5 10.4L665.2 9.0L663.8 7.7L662.3 6.6L660.7 5.5L659.1 4.6L657.4 3.9L655.7 3.2L654.0 2.8L652.3 2.4L650.6 2.3L648.9 2.3L647.3 2.5L645.8 2.8L644.3 3.3L643.0 3.9L641.7 4.7L640.6 5.6L639.6 6.6L638.7 7.8L638.0 9.1L637.5 10.4L637.1 11.9L636.9 13.4L636.8 15.0L636.9 16.6L637.2 18.2L637.7 19.9L638.3 21.5L639.0 23.1L640.0 24.7L641.0 26.2L642.2 27.7L643.5 29.0L644.9 30.3L646.4 31.4L647.9 32.5L649.6 33.4L651.2 34.2L652.9 34.8L654.7 35.3L656.4 35.6L658.1 35.7L659.7 35.7L661.3 35.6L662.9 35.2L664.3 34.8L665.7 34.1L667.0 33.3L668.1 32.4ZM823.1 27.5L823.0 26.0L822.8 24.4L822.4 22.9L821.9 21.4L821.2 20.0L820.3 18.7L819.4 17.4L818.3 16.3L817.1 15.2L815.8 14.3L814.4 13.5L813.0 12.9L811.5 12.3L809.9 12.0L808.3 11.7L806.7 11.6L805.1 11.7L803.5 12.0L801.9 12.3L800.4 12.9L798.9 13.5L797.6 14.3L796.3 15.2L795.1 16.3L794.0 17.4L793.0 18.7L792.2 20.0L791.5 21.4L791.0 22.9L790.6 24.4L790.3 26.0L790.3 27.5L790.3 29.1L790.6 30.6L791.0 32.1L791.5 33.6L792.2 35.0L793.0 36.3L794.0 37.6L795.1 38.7L796.3 39.8L797.6 40.7L798.9 41.5L800.4 42.2L801.9 42.7L803.5 43.1L805.1 43.3L806.7 43.4L808.3 43.3L809.9 43.1L811.5 42.7L813.0 42.2L814.4 41.5L815.8 40.7L817.1 39.8L818.3 38.7L819.4 37.6L820.3 36.3L821.2 35.0L821.9 33.6L822.4 32.1L822.8 30.6L823.0 29.1ZM615.3 9.9L616.5 7.0L618.6 4.6L621.3 2.9L624.5 2.1L627.7 2.3L630.8 3.1L636.2 6.6M733.6 66.6L733.4 65.5L732.8 64.6L731.9 64.0L730.8 63.8L729.7 64.0L728.8 64.6L728.2 65.5L728.0 66.6L728.2 67.7L728.8 68.6L729.7 69.2L730.8 69.4L731.9 69.2L732.8 68.6L733.4 67.7ZM450.8 420.2L447.3 433.4L447.4 433.9L447.7 434.3L448.1 434.4L448.6 434.3L460.1 426.9L471.6 434.3L472.0 434.4L472.3 434.4L472.7 434.0L472.9 433.4L469.4 420.2L479.9 411.5L480.2 411.1L480.2 410.6L479.9 410.2L479.4 410.0L465.8 409.3L460.8 396.5L460.4 396.1L459.8 396.0L459.5 396.3L459.3 396.5L454.4 409.3L440.7 410.0L440.3 410.2L440.0 410.6L440.0 411.1L440.2 411.5ZM509.5 408.7L503.1 432.6L503.2 433.1L503.5 433.5L503.9 433.7L504.4 433.5L525.2 420.1L546.0 433.5L546.4 433.7L546.7 433.6L547.2 433.2L547.3 432.6L541.0 408.7L560.1 393.0L560.4 392.6L560.4 392.1L560.1 391.7L559.7 391.5L535.0 390.2L526.0 367.1L525.6 366.6L525.0 366.6L524.7 366.7L524.4 367.1L515.5 390.2L490.8 391.5L490.3 391.7L490.0 392.1L490.0 392.6L490.3 393.0ZM600.1 399.0L591.5 431.3L591.6 431.8L591.9 432.2L592.3 432.4L592.8 432.3L620.9 414.1L649.0 432.3L649.4 432.4L649.8 432.4L650.2 432.0L650.3 431.3L641.8 399.0L667.7 377.9L668.0 377.4L668.0 376.9L667.7 376.5L667.2 376.4L633.8 374.5L621.7 343.3L621.3 342.9L620.7 342.8L620.4 343.0L620.1 343.3L608.0 374.5L574.6 376.4L574.2 376.5L573.9 376.9L573.9 377.4L574.2 377.9ZM695.8 408.7L689.5 432.6L689.5 433.1L689.8 433.5L690.3 433.7L690.7 433.5L711.5 420.1L732.3 433.5L732.7 433.7L733.1 433.6L733.5 433.2L733.6 432.6L727.3 408.7L746.5 393.0L746.7 392.6L746.7 392.1L746.5 391.7L746.0 391.5L721.3 390.2L712.3 367.1L712.0 366.6L711.3 366.6L711.0 366.7L710.8 367.1L701.8 390.2L677.1 391.5L676.6 391.7L676.3 392.1L676.3 392.6L676.6 393.0ZM765.7 420.2L762.2 433.4L762.2 433.9L762.5 434.3L763.0 434.4L763.5 434.3L775.0 426.9L786.4 434.3L786.8 434.4L787.2 434.4L787.6 434.0L787.7 433.4L784.2 420.2L794.8 411.5L795.1 411.1L795.1 410.6L794.8 410.2L794.3 410.0L780.7 409.3L775.7 396.5L775.3 396.1L774.7 396.0L774.4 396.2L774.2 396.5L769.2 409.3L755.6 410.0L755.1 410.2L754.9 410.6L754.8 411.1L755.1 411.5Z"/>
+  </defs></svg>
+
+  <main id="topo">
+    <!-- TOPO: a parede escura com o neon da barbearia; a cordinha liga e desliga; rolando, o amarelo toma a tela -->
+    <section class="hero" data-cena aria-labelledby="hero-titulo">
+      <div class="hero__fixo">
+        <div class="hero__cabelo" aria-hidden="true"></div>
+        <div class="hero__foco" aria-hidden="true"></div>
+        <h1 class="hero__nome" id="hero-titulo">
+          <span class="sr">J.Lukas Barber Shop, barbearia no Setor Sul do Gama</span>
+          <span class="hero__p hero__p--1" aria-hidden="true">
+            <svg class="neon" viewBox="-40 -40 1080 513">
+              <g class="neon__vidro"><use href="#tubo-nome"/><use href="#tubo-tesoura"/></g>
+              <g class="neon__nome"><use class="neon__halo" href="#tubo-nome"/><use class="neon__gas" href="#tubo-nome"/><use class="neon__miolo" href="#tubo-nome"/></g>
+              <g class="neon__resto"><use class="neon__halo" href="#tubo-tesoura"/><use class="neon__gas" href="#tubo-tesoura"/><use class="neon__miolo" href="#tubo-tesoura"/></g>
+            </svg>
+          </span>
+          <span class="hero__p hero__p--2" aria-hidden="true"><span class="placa">Barber Shop</span></span>
+        </h1>
+        <canvas class="hero__gl" aria-hidden="true"></canvas>
+        <button class="cordinha" type="button" aria-pressed="true" aria-label="Ligar ou desligar o letreiro"><i aria-hidden="true"></i><span data-ui>Puxe</span></button>
+        <p class="hero__status" data-ui><span class="ponto" aria-hidden="true"></span><span data-status>Aberto de domingo a domingo</span></p>
+        <div class="hero__base" data-ui>
+          <p class="hero__texto"><strong>Visual no padrão premium, no Setor Sul do Gama.</strong> Escolha o horário aqui e mande o pedido no nosso WhatsApp.</p>
+          <div class="hero__botoes">
+            <button class="botao botao--claro botao--seta" type="button" data-agendar>Agendar horário</button>
+            <a class="botao botao--linha" href="#infinity">Plano Infinity</a>
+          </div>
+        </div>
+        <div class="abertura__ui" aria-hidden="true"><button class="abertura__pular" type="button" tabindex="-1">Pular</button></div>
+      </div>
+    </section>
+
+    <!-- CARDÁPIO: a linha acende e a ferramenta do serviço segue o cursor -->
+    <section class="cardapio secao secao--clara" id="cardapio" aria-labelledby="cardapio-titulo">
+      <div class="secao__miolo">
+        <h2 class="titulo" id="cardapio-titulo" data-titulo><span class="leve">O que vai ser</span> <span class="forte">hoje?</span></h2>
+        <p class="secao__texto">Toque no serviço para escolher o dia e a hora.</p>
+        <ol class="cardapio__lista" data-lista><li class="linha" data-servico="0" data-ferramenta="tesoura"><span class="linha__num">#0</span><span class="linha__nome"><strong>Corte</strong><small>Na máquina, na tesoura ou nos dois</small></span><span class="linha__tempo mono">tesoura</span><span class="linha__preco"></span><button class="pilula" type="button" data-agendar="0">Agendar</button></li><li class="linha" data-servico="1" data-ferramenta="maquina"><span class="linha__num">#1</span><span class="linha__nome"><strong>Degradê</strong><small>Baixo, médio ou alto: você escolhe</small></span><span class="linha__tempo mono">máquina</span><span class="linha__preco"></span><button class="pilula" type="button" data-agendar="1">Agendar</button></li><li class="linha" data-servico="2" data-ferramenta="navalha"><span class="linha__num">#2</span><span class="linha__nome"><strong>Barba</strong><small>Aparada, com o contorno marcado</small></span><span class="linha__tempo mono">navalha</span><span class="linha__preco"></span><button class="pilula" type="button" data-agendar="2">Agendar</button></li><li class="linha" data-servico="3" data-ferramenta="pincel"><span class="linha__num">#3</span><span class="linha__nome"><strong>Corte e barba</strong><small>Já sai com tudo feito</small></span><span class="linha__tempo mono">pincel</span><span class="linha__preco"></span><button class="pilula" type="button" data-agendar="3">Agendar</button></li><li class="linha" data-servico="4" data-ferramenta="aparador"><span class="linha__num">#4</span><span class="linha__nome"><strong>Desenho</strong><small>Risco ou desenho na lateral</small></span><span class="linha__tempo mono">aparador</span><span class="linha__preco"></span><button class="pilula" type="button" data-agendar="4">Agendar</button></li></ol>
+        <p class="cardapio__pe">O valor você confirma no WhatsApp</p>
+      </div>
+      <div class="cardapio__ferramenta" aria-hidden="true"></div>
+    </section>
+
+    <!-- PLANO INFINITY: o infinito em neon se enche conforme a rolagem -->
+    <section class="infinito" id="infinity" data-cena aria-labelledby="infinito-titulo">
+      <div class="infinito__fixo">
+        <canvas class="infinito__gl" aria-hidden="true"></canvas>
+        <div class="infinito__texto">
+          <h2 class="infinito__frase" id="infinito-titulo"><span>Plano Infinity:</span> <span>corte sem fim.</span></h2>
+          <ul class="infinito__fatos">
+            <li><b>R$ 79,90</b><span>Por mês, com o cabelo sempre em dia.</span></li>
+            <li><b>Cortes ilimitados</b><span>Cresceu, é só voltar para a cadeira.</span></li>
+            <li><b>Vagas limitadas</b><span>Pergunte no WhatsApp se ainda tem lugar para você.</span></li>
+          </ul>
+          <a class="botao botao--claro botao--seta" href="https://wa.me/" target="_blank" rel="noopener" data-plano>Quero o plano Infinity</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- OS CORTES: os espelhos da casa, com a barra de luz de cada lado -->
+    <section class="espelhos secao secao--escura" id="cortes" data-cena aria-labelledby="cortes-titulo">
+      <div class="espelhos__fixo">
+        <div class="secao__miolo">
+          <div class="espelhos__cabeca">
+            <h2 class="titulo" id="cortes-titulo" data-titulo><span class="leve">Saíram</span> <span class="forte">da nossa cadeira.</span></h2>
+            <button class="botao botao--claro botao--seta" type="button" data-agendar data-cta-espelho>Quero esse corte</button>
+          </div>
+          <div class="espelhos__fila" role="tablist" aria-label="Cortes"><button class="espelho is-ativo" type="button" role="tab" aria-selected="true" data-servico="4" data-corte="Grega"><span class="espelho__luminaria" aria-hidden="true"><i></i></span><span class="espelho__vidro"><img src="./img/espelho-1.webp" alt="Corte com desenho de grega na lateral e topo penteado para trás, de perfil" loading="lazy" decoding="async"></span><span class="espelho__info"><span class="espelho__num">#1</span><span class="espelho__nome">Grega</span><span class="espelho__extra mono">Desenho na lateral, topo para trás</span></span></button><button class="espelho" type="button" role="tab" aria-selected="false" data-servico="3" data-corte="Topete com barba"><span class="espelho__luminaria" aria-hidden="true"><i></i></span><span class="espelho__vidro"><img src="./img/espelho-2.webp" alt="Topete alto com degradê que desce até a barba desenhada, de perfil" loading="lazy" decoding="async"></span><span class="espelho__info"><span class="espelho__num">#2</span><span class="espelho__nome">Topete com barba</span><span class="espelho__extra mono">Degradê que desce até a barba</span></span></button><button class="espelho" type="button" role="tab" aria-selected="false" data-servico="1" data-corte="Cacheado"><span class="espelho__luminaria" aria-hidden="true"><i></i></span><span class="espelho__vidro"><img src="./img/espelho-3.webp" alt="Cabelo cacheado com degradê e um risco atrás da orelha, de perfil" loading="lazy" decoding="async"></span><span class="espelho__info"><span class="espelho__num">#3</span><span class="espelho__nome">Cacheado</span><span class="espelho__extra mono">Topo solto, risco atrás da orelha</span></span></button><button class="espelho" type="button" role="tab" aria-selected="false" data-servico="3" data-corte="Crespo"><span class="espelho__luminaria" aria-hidden="true"><i></i></span><span class="espelho__vidro"><img src="./img/espelho-4.webp" alt="Cabelo crespo com degradê baixo e barba cheia, de perfil" loading="lazy" decoding="async"></span><span class="espelho__info"><span class="espelho__num">#4</span><span class="espelho__nome">Crespo</span><span class="espelho__extra mono">Degradê baixo com barba cheia</span></span></button><button class="espelho" type="button" role="tab" aria-selected="false" data-servico="1" data-corte="Risca"><span class="espelho__luminaria" aria-hidden="true"><i></i></span><span class="espelho__vidro"><img src="./img/espelho-5.webp" alt="Corte com risca marcada e lateral esfumada, visto de trás" loading="lazy" decoding="async"></span><span class="espelho__info"><span class="espelho__num">#5</span><span class="espelho__nome">Risca</span><span class="espelho__extra mono">Risca marcada, lateral esfumada</span></span></button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- A CASA: a foto ocupa a tela toda e se aproxima com a rolagem -->
+    <section class="casa" id="casa" aria-labelledby="casa-titulo">
+      <div class="casa__foto"><img src="./img/casa.webp" alt="Entrada da barbearia J.Lukas, com o salão ao fundo, o letreiro neon aceso e a parede de folhas à direita" loading="lazy" decoding="async"></div>
+      <div class="secao__miolo casa__miolo">
+        <h2 class="titulo" id="casa-titulo" data-titulo><span class="leve">Pode</span> <span class="forte">entrar.</span></h2>
+        <p class="secao__texto">De segunda a sábado, das 8h às 20h. No domingo, até as 14h30.</p>
+        <a class="botao botao--linha" href="https://www.instagram.com/studio_j.lukas/" target="_blank" rel="noopener">Ver no Instagram</a>
+      </div>
+    </section>
+
+    <!-- AVALIAÇÕES: a nota do Google roda como hodômetro -->
+    <section class="avaliacoes secao secao--clara" id="avaliacoes" aria-labelledby="avaliacoes-titulo">
+      <div class="secao__miolo avaliacoes__miolo">
+        <div>
+          <p class="nota-grande" aria-label="4,9"><span class="odometro">4</span><span class="nota-grande__virgula">,</span><span class="odometro">9</span></p>
+          <p class="avaliacoes__fonte"><span>265 avaliações</span> no Google</p>
+        </div>
+        <div>
+          <h2 class="titulo" id="avaliacoes-titulo" data-titulo><span class="leve">Quem sentou,</span> <span class="forte">recomenda.</span></h2>
+          <div class="pilha">
+            <blockquote class="depo"><p>“Atendimento bom, corte perfeito. Recomendo muito.”</p><footer>Avaliação no Google</footer></blockquote>
+            <blockquote class="depo"><p>“Ótimo barbeiro com uma ótima barbearia. Preço super justo e um excelente serviço prestado!!!”</p><footer>Avaliação no Google</footer></blockquote>
+            <blockquote class="depo"><p>“Atendimento excelente, supera a expectativa do cliente! Profissional com mais de 20 anos de profissão.”</p><footer>Avaliação no Google</footer></blockquote>
+            <button class="pilha__proximo" type="button"><span data-pilha-n>1 / 3</span> · Próxima</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ONDE FICA -->
+    <section class="endereco secao secao--escura" id="endereco" aria-labelledby="endereco-titulo">
+      <div class="secao__miolo endereco__miolo">
+        <div class="endereco__texto">
+          <h2 class="titulo titulo--duas" id="endereco-titulo" data-titulo><span class="leve">Setor Sul,</span> <span class="forte">Praça 02.</span></h2>
+          <address class="endereco__lugar">Praça 02, bloco A, loja 05<br>Setor Sul, Gama, DF<br><a href="https://wa.me/" target="_blank" rel="noopener" class="endereco__fone" data-zap>(61) 99125-2226</a></address>
+          <dl class="horario">
+            <div data-dias="1-5"><dt>Seg – sex</dt><dd>8h – 20h</dd></div>
+            <div data-dias="6"><dt>Sábado</dt><dd>8h – 20h</dd></div>
+            <div data-dias="0"><dt>Domingo</dt><dd>8h – 14h30</dd></div>
+          </dl>
+          <a class="botao botao--claro botao--seta endereco__rota" href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia%20J.Lukas%20Premium%2C%20Setor%20Sul%20Pra%C3%A7a%2002%20Bloco%20A%20Loja%2005%2C%20Gama%2C%20Bras%C3%ADlia%20-%20DF" target="_blank" rel="noopener">Traçar rota</a>
+        </div>
+        <figure class="mapa">
+          <svg class="mapa__svg" viewBox="0 0 600 520" role="img" aria-label="Mapa ilustrativo com o caminho até a J.Lukas">
+            <g class="mapa__ruas" fill="none" stroke-linecap="round">
+              <path d="M-40 90 L640 90"/><path d="M-40 430 L640 430"/><path d="M110 -40 L110 560"/><path d="M330 -40 L330 560"/><path d="M540 -40 L540 560"/>
+              <path class="fina" d="M-40 200 L640 200"/><path class="fina" d="M-40 330 L640 330"/><path class="fina" d="M220 -40 L220 560"/><path class="fina" d="M430 -40 L430 560"/>
+            </g>
+            <path class="mapa__rota" d="M110 430 L330 430 L330 330 L430 330 L452 280" fill="none"/>
+            <g class="mapa__metro"><circle cx="110" cy="430" r="11"/><text x="92" y="468">Você</text></g>
+            <g class="mapa__nos"><circle class="mapa__pulso" cx="452" cy="280" r="26"/><circle cx="452" cy="280" r="26"/><text x="424" y="240">J.Lukas</text></g>
+          </svg>
+          <figcaption>Mapa ilustrativo</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- DÚVIDAS -->
+    <section class="duvidas secao secao--escura" id="duvidas" aria-labelledby="duvidas-titulo">
+      <div class="secao__miolo duvidas__miolo">
+        <h2 class="titulo duvidas__titulo" id="duvidas-titulo" data-titulo="desfoque"><span class="leve">Ficou alguma</span> <span class="forte">dúvida?</span></h2>
+        <div class="acordeao">
+          <details><summary>Como eu marco?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Escolha o serviço, o dia e a hora aqui. No fim, o pedido abre pronto no nosso WhatsApp: é só enviar.</p></div></details>
+          <details><summary>Meu horário já fica garantido?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Ele vale quando a gente responder confirmando na conversa.</p></div></details>
+          <details><summary>Como entro no plano Infinity?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Mande “Quero o plano Infinity” no WhatsApp. As vagas são limitadas, então a gente responde se ainda tem lugar.</p></div></details>
+          <details><summary>Vocês abrem no domingo?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Sim, das 8h às 14h30.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="fecho secao--escura" id="fecho" aria-labelledby="fecho-titulo">
+      <div class="secao__miolo fecho__linha">
+        <h2 class="fecho__titulo" id="fecho-titulo" data-titulo><span class="leve">O letreiro</span> <span class="forte">está aceso.</span></h2>
+        <button class="botao botao--claro botao--seta" type="button" data-agendar>Agendar horário</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p class="rodape__nome" aria-hidden="true"></p>
+    <div class="rodape__pe">
+      <nav class="rodape__links" aria-label="Rodapé"><a href="#cardapio">Serviços</a><a href="#infinity">Plano</a><a href="#cortes">Cortes</a><a href="#casa">A casa</a><a href="#endereco">Onde fica</a></nav>
+      <p class="rodape__nota">Proposta de site criada por Ítalo Sousa. Ainda não é o site oficial da barbearia. Cadeira 3D: <a href="https://sketchfab.com/3d-models/barber-chair-b608436ca02d40c6a914fca72f7b3619" target="_blank" rel="noopener">“Barber Chair”</a>, de sweedboy69 (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)</p>
+    </div>
+  </footer>
+
+  <div class="agenda" hidden>
+  <div class="agenda__veu" data-fechar></div>
+  <aside class="agenda__gaveta" role="dialog" aria-modal="true" aria-labelledby="agenda-titulo">
+    <header class="agenda__topo">
+      <p class="agenda__passo mono" data-passo-rotulo>Passo 1 de 3</p>
+      <h2 class="agenda__titulo" id="agenda-titulo" data-passo-titulo>Escolha o serviço</h2>
+      <span class="agenda__barra" aria-hidden="true"><i></i></span>
+      <button class="agenda__fechar" type="button" data-fechar aria-label="Fechar o agendamento"><svg viewBox="0 0 16 16"><path d="M8 2.5v11M2.5 8h11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+    </header>
+    <div class="agenda__corpo" data-corpo></div>
+    <footer class="agenda__rodape">
+      <p class="agenda__resumo mono" data-resumo>Nada escolhido ainda</p>
+      <button class="agenda__voltar" type="button" data-voltar>Voltar</button>
+      <button class="botao botao--claro botao--pequeno agenda__seguir" type="button" data-seguir disabled>Continuar</button>
+    </footer>
+  </aside>
+</div>
+</body>
+</html>
